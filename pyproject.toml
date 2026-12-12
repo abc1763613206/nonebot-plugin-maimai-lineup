@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nonebot-plugin-maimai-lineup"
+version = "3.1.2"
+description = "基于 MongoDB 的 NoneBot2 舞萌 DX 机厅排卡人数统计与管理插件"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+keywords = ["nonebot", "nonebot2", "maimai", "arcade", "mongodb", "onebot"]
+classifiers = [
+    "Framework :: Robot Framework",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+dependencies = [
+    "nonebot2>=2.2.0",
+    "nonebot-adapter-onebot>=2.3.0",
+    "nonebot-plugin-saa>=0.6.0",
+    "nonebot-plugin-apscheduler>=0.4.0",
+    "pymongo>=4.0.0",
+    "httpx>=0.24.0",
+    "pytz>=2023.3",
+    "pydantic>=1.10.0",
+]
+
+[project.optional-dependencies]
+rauthman = ["nonebot-plugin-rauthman"]
+
+[project.urls]
+Homepage = "https://github.com/abc1763613206/nonebot-plugin-maimai-lineup"
+Repository = "https://github.com/abc1763613206/nonebot-plugin-maimai-lineup"
+Issues = "https://github.com/abc1763613206/nonebot-plugin-maimai-lineup/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["nonebot_plugin_maimai_lineup"]
